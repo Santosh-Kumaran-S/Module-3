@@ -10,8 +10,17 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+
+```python
+x = ('p', 'y', 't', 'h', 'o', 'n', 8, 2, 5)
+print('n' in x)
+print(8 in x)
+```
 
 ## Output
 
+![Output](screenshots/q5_tuple_check.png)
+
 ## Result
+
+The Python program was executed successfully and the output was verified.
